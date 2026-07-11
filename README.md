@@ -1,6 +1,6 @@
-<<<<<<< HEAD
+
 # refile-converter
-=======
+
 # Word to PDF Converter
 
 A cross-platform React Native mobile app that converts Word documents (.docx) to PDF with high-fidelity formatting preservation — entirely on-device, no internet required.
@@ -145,4 +145,3 @@ Supports Light, Dark, and System (follows device setting) themes.
 ## License
 
 MIT
->>>>>>> 9455935c9267f2299e5da9a57ccdc0c1baa0cae1
